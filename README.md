@@ -1,10 +1,10 @@
 # DonQuixote-R: clear com.apple.quarantine and re-sign app bundle
 
-![Platform](https://shields.io)
-![Architecture](https://shields.io)
-![Swift](https://shields.io)
-![Xcode](https://shields.io)
-![Downloads](https://shields.io)
+![Platform](https://img.shields.io/badge/macOS-15.0%2B-orange.svg)
+![Architecture](https://img.shields.io/badge/Apple%20Silicon-arm64-lightgrey.svg)
+![Swift](https://img.shields.io/badge/Swift-5%2B-F05138.svg)
+![Xcode](https://img.shields.io/badge/Xcode-15%2B-blue.svg)
+![Downloads](https://img.shields.io/github/downloads/ITGower/DonQuixote_R/total?style=flat&label=Downloads)
 
 **DonQuixote-R** is a lightweight SwiftUI application for macOS that removes the `com.apple.quarantine` extended attribute from files downloaded from the Internet. Works by accepting files via drag and drop onto the app window.
 
@@ -14,7 +14,7 @@
 
 ## Installation
 
-1. Download the latest `DonQuixote-R.dmg` from the [Releases](https://github.com) page.
+1. Download the latest `DonQuixote-R.dmg` from the [Releases](http1. Download the latest `DonQuixote-R.dmg` from the [Releases](https://github.com/ITGower/DonQuixote_R/releases) page.
 2. Open the `.dmg` image and drag **DonQuixote-R** into the **Applications** folder.
 
 | DMG Installer |
