@@ -1,0 +1,50 @@
+/* 
+  Localizable.strings
+  DonQuixote-R
+  English localization
+*/
+
+/* UI Strings */
+"drop_file_here" = "Drop file here";
+"remove_quarantine_subtitle" = "to remove - quarantine";
+"resign_after_processing_option" = "   Re-sign app and Sparkle";
+"architecture_label_format" = "Architecture: %@";
+"architecture_intel_silicon" = "Intel (x86_64) and Silicon (arm64)";
+"architecture_intel_only" = "Intel (x86_64) only";
+"architecture_silicon_only" = "Silicon (arm64) only";
+"architecture_other_format" = "Other (%@)";
+"architecture_accessibility_label_format" = "Binary architecture information: %@";
+"ok_button" = "OK";
+
+/* Alert Titles */
+"error_title" = "Error";
+"success_title" = "Success";
+
+/* Error Messages */
+"error_single_file" = "Failed to remove quarantine attribute. The file may be in a protected location or require administrator privileges.";
+"error_multiple_files" = "Failed to remove quarantine attribute from %d file(s). Some files may be in protected locations or require administrator privileges.";
+"error_resign_failed_single" = "Quarantine was removed, but re-signing failed for 1 item.";
+"error_resign_failed_multiple" = "Quarantine was removed, but re-signing failed for %d item(s).";
+
+/* Success Messages */
+"success_removed_single" = "Successfully removed quarantine attribute from file.\n\nThis message and the app will close automatically in 5 seconds.";
+"success_removed_multiple" = "Successfully removed quarantine attribute from %d files.\n\nThis message and the app will close automatically in 5 seconds.";
+"success_not_present_single" = "Successfully processed 1 file (quarantine attribute was not present).\n\nThis message and the app will close automatically in 5 seconds.";
+"success_not_present_multiple" = "Successfully processed %d files (quarantine attribute was not present).\n\nThis message and the app will close automatically in 5 seconds.";
+"success_mixed" = "Successfully processed %d files (com.apple.quarantine was present in %d and absent in %d).\n\nThis message and the app will close automatically in 5 seconds..";
+"success_resigned_none" = "Successfully processed %d file(s). The dropped items contained no app bundles to re-sign.\n\nThis message and the app will close automatically in 5 seconds.";
+"success_resigned_single" = "Successfully processed %d file(s) and re-signed 1 app bundle.\n\nThis message and the app will close automatically in 5 seconds.";
+"success_resigned_multiple" = "Successfully processed %d file(s) and re-signed %d app bundles.\n\nThis message and the app will close automatically in 5 seconds.";
+
+/* Language Menu */
+"menu_language" = "Language";
+"menu_select_language" = "Select Language...";
+"language_selector_title" = "Select Language";
+"accept" = "Accept";
+"cancel" = "Cancel";
+"ok" = "OK";
+"language_changed_title" = "Language Changed";
+"language_changed_message" = "Please restart the application\nto apply the new language.";
+
+/* Finder Service */
+"finder_service_label" = "Clear Quarantine Attribute";

@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  DonQuixote-R
+  German localization
+*/
+
+/* UI Strings */
+"drop_file_here" = "Datei hier ablegen";
+"remove_quarantine_subtitle" = "quarantine entfernen";
+"resign_after_processing_option" = "   Re-Sign-App und Sparkle";
+"architecture_label_format" = "Architektur: %@";
+"architecture_intel_silicon" = "Intel (x86_64) und Silicon (arm64)";
+"architecture_intel_only" = "Nur Intel (x86_64) ";
+"architecture_silicon_only" = "Nur Silicon (arm64)";
+"architecture_other_format" = "Andere (%@)";
+"architecture_accessibility_label_format" = "Informationen zur Binärarchitektur: %@";
+"ok_button" = "OK";
+
+/* Alert Titles */
+"error_title" = "Fehler";
+"success_title" = "Erfolg";
+
+/* Error Messages */
+"error_single_file" = "Das Quarantäne-Attribut konnte nicht entfernt werden. Die Datei befindet sich möglicherweise an einem geschützten Ort oder erfordert Administratorrechte.";
+"error_multiple_files" = "Das Quarantäne-Attribut konnte nicht von %d Datei(en) entfernt werden. Einige Dateien befinden sich möglicherweise an geschützten Orten oder erfordern Administratorrechte.";
+"error_resign_failed_single" = "Quarantäne wurde entfernt, aber die Neusignierung ist bei 1 Element fehlgeschlagen.";
+"error_resign_failed_multiple" = "Quarantäne wurde entfernt, aber die Neusignierung ist bei %d Element(en) fehlgeschlagen.";
+
+/* Success Messages */
+"success_removed_single" = "Quarantäne-Attribut erfolgreich von der Datei entfernt.\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_removed_multiple" = "Quarantäne-Attribut erfolgreich von %d Dateien entfernt.\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_not_present_single" = "1 Datei erfolgreich verarbeitet (Quarantäne-Attribut war nicht vorhanden).\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_not_present_multiple" = "%d Dateien erfolgreich verarbeitet (Quarantäne-Attribut war nicht vorhanden).\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_mixed" = "%d Dateien erfolgreich verarbeitet (com.apple.quarantine war in %d vorhanden und in %d nicht vorhanden).\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_resigned_none" = "%d Datei(en) erfolgreich verarbeitet. Es mussten keine App-Bundles neu signiert werden.\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_resigned_single" = "%d Datei(en) erfolgreich verarbeitet und 1 App-Bundle neu signiert.\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+"success_resigned_multiple" = "%d Datei(en) erfolgreich verarbeitet und %d App-Bundles neu signiert.\n\nDiese Nachricht und die App werden in 5 Sekunden automatisch geschlossen.";
+
+/* Language Menu */
+"menu_language" = "Sprache";
+"menu_select_language" = "Sprache auswählen...";
+"language_selector_title" = "Sprache auswählen";
+"accept" = "Akzeptieren";
+"cancel" = "Abbrechen";
+"ok" = "Akzeptieren";
+"language_changed_title" = "Sprache geändert";
+"language_changed_message" = "Bitte starten Sie die Anwendung neu,\num die neue Sprache anzuwenden.";
+
+/* Finder Service */
+"finder_service_label" = "Quarantäne-Attribut entfernen";
+

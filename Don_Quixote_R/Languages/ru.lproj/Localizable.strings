@@ -1,0 +1,50 @@
+/* 
+  Localizable.strings
+  DonQuixote-R
+  Russian localization
+*/
+
+/* UI Strings */
+"drop_file_here" = "Перетащите файл сюда";
+"remove_quarantine_subtitle" = "чтобы снять с карантина";
+"resign_after_processing_option" = "   Переподписать приложение";
+"architecture_label_format" = "Архитектура: %@";
+"architecture_intel_silicon" = "Intel (x86_64) и Apple Silicon (arm64)";
+"architecture_intel_only" = "Только Intel (x86_64)";
+"architecture_silicon_only" = "Только Apple Silicon (arm64)";
+"architecture_other_format" = "Другая (%@)";
+"architecture_accessibility_label_format" = "Информация об архитектуре исполняемого файла: %@";
+"ok_button" = "ОК";
+
+/* Alert Titles */
+"error_title" = "Ошибка";
+"success_title" = "Готово";
+
+/* Error Messages */
+"error_single_file" = "Не удалось удалить атрибут карантина. Возможно, файл находится в защищённой папке или требуются права администратора.";
+"error_multiple_files" = "Не удалось удалить атрибут карантина у %d файл(ов). Возможно, некоторые файлы находятся в защищённых папках или требуются права администратора.";
+"error_resign_failed_single" = "Атрибут карантина удалён, но не удалось переподписать 1 объект.";
+"error_resign_failed_multiple" = "Атрибут карантина удалён, но не удалось переподписать %d объект(ов).";
+
+/* Success Messages */
+"success_removed_single" = "Атрибут карантина успешно удалён из файла.\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_removed_multiple" = "Атрибут карантина успешно удалён из %d файл(ов).\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_not_present_single" = "Успешно обработан 1 файл (атрибут карантина отсутствовал).\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_not_present_multiple" = "Успешно обработано %d файл(ов) (атрибут карантина отсутствовал).\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_mixed" = "Успешно обработано %d файл(ов) (атрибут com.apple.quarantine присутствовал в %d и отсутствовал в %d).\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_resigned_none" = "Успешно обработано %d файл(ов). Среди перетащенных объектов не было пакетов приложений для переподписи.\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_resigned_single" = "Успешно обработано %d файл(ов) и переподписан 1 пакет приложения.\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+"success_resigned_multiple" = "Успешно обработано %d файл(ов) и переподписано %d пакет(ов) приложений.\n\nЭто окно и приложение закроются автоматически через 5 секунд.";
+
+/* Language Menu */
+"menu_language" = "Язык";
+"menu_select_language" = "Выбрать язык...";
+"language_selector_title" = "Выбор языка";
+"accept" = "Применить";
+"cancel" = "Отмена";
+"ok" = "ОК";
+"language_changed_title" = "Язык изменён";
+"language_changed_message" = "Перезапустите приложение,\nчтобы применить новый язык.";
+
+/* Finder Service */
+"finder_service_label" = "Удалить атрибут карантина";
