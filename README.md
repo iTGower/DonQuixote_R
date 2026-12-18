@@ -14,7 +14,7 @@
 
 ## Installation
 
-1. Download the latest `DonQuixote-R.dmg` from the [Releases](http1. Download the latest `DonQuixote-R.dmg` from the [Releases](https://github.com/ITGower/DonQuixote_R/releases) page.
+1. Download the latest `.dmg` (`universal`, `arm64`, or `x86_64`) from the [Releases](https://github.com/ITGower/DonQuixote_R/releases) page.
 2. Open the `.dmg` image and drag **DonQuixote-R** into the **Applications** folder.
 
 | DMG Installer |
@@ -41,7 +41,8 @@ codesign --force --deep --sign - \
 
 **Note**: This is not necessary or recommended for apps digitally signed with an Apple Developer ID.
 
-### Architecture detection
+### ![Architecture](https://img.shields.io/badge/macOS-Universal%20(arm64%20%7C%20x86__64)-lightgrey.svg)
+
 
 If the file dragged onto the window is an `.app`, a macOS executable, or a library, **DonQuixote-R** runs `lipo -archs` on the binary. The architecture result (e.g., `Intel (x86_64) and Silicon (arm64)`, `Only Intel`, or `Only Silicon`) is shown in the success alert message. For multiple-file drops, no architecture info is shown. Non-binary files (plain documents, scripts, etc.) silently return nothing.
 
