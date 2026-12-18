@@ -80,7 +80,7 @@ If the file dragged onto the window is an `.app`, a macOS executable, or a libra
 ## Requirements
 
 - macOS 15.0 or later
-- Apple Silicon (arm64)
+- Apple Silicon (arm64) or Intel (x86_64)
 - Xcode 15.0 or later (for building from source)
 
 ## First Run Note
